@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "octopus-exporter"
+version = "1.0.0"
+description = "Prometheus exporter for Octopus Energy Kraken API consumption data"
+requires-python = ">=3.12"
+license = { text = "MIT-0" }
+dependencies = []
